@@ -7,17 +7,20 @@ Example:
 ```
 export default class SportApiService extends ApiService {
    constructor(){
-      super()
-      this.API_KEY = process.env.SPORT_API_KEY
-      this.API_LINK = `https://api.example.com/api_key=${API_KEY}`
+      super({
+         API_KEY = process.env.SPORT_API_KEY
+         API_LINK = `https://api.example.com/api_key=${API_KEY}`
+      })
    }
    
    async getAllTeams(){
-      return this.request(`${this.API_LINK}/teams`, this.deafultConfig)
+      const res = await this.get(`${this.creds.API_LINK}/teams`)
+      return res
    }
    
    async getTeamByName(teamName){
-      return this.request(`${this.API_LINK}/teams?name=${teamName}`, this.deafultConfig)
+      const res = await this.request(`${this.creds.API_LINK}/teams?name=${teamName}`)
+      return res
    }
 }
 ```
