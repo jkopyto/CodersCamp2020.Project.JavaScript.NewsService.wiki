@@ -19,7 +19,7 @@ export default class SportApiService extends ApiService {
    }
    
    async getTeamByName(teamName){
-      const res = await this.request(`${this.creds.API_LINK}/teams?name=${teamName}`)
+      const res = await this.get(`${this.creds.API_LINK}/teams?name=${teamName}`)
       return res
    }
 }
