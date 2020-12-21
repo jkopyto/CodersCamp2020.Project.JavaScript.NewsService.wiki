@@ -5,4 +5,4 @@ For error reporting in our production build we are using **Sentry**. It's and er
 ## Error
 ![Error Report example](https://i.imgur.com/629my4l.png)
 
-This is how an example error report will look like. It gives us an important informations about user OS, Browser and also commit hash
+This is an example of how error report will look like. It gives us an important informations about user OS, Browser and also commit hash
