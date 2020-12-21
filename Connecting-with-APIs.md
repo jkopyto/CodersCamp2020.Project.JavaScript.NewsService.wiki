@@ -1,0 +1,32 @@
+# Connectig with APIs
+
+* Every single API should have its own service that will have implemented methods to communicate with it
+
+Example:
+
+```
+export default class SportApiService extends ApiService {
+   constructor(){
+      super()
+      this.API_KEY = process.env.SPORT_API_KEY
+      this.API_LINK = `https://api.example.com/api_key=${API_KEY}`
+   }
+   
+   async getAllTeams(){
+      return this.request(`${this.API_LINK}/teams`, this.deafultConfig)
+   }
+   
+   async getTeamByName(teamName){
+      return this.request(`${this.API_LINK}/teams?name=${teamName}`, this.deafultConfig)
+   }
+}
+```
+
+* After that it needs to be registered in main file: `index.js`
+```
+provider.provide("SportApi", new SportApiService())
+```
+
+Then, you can use your API in other JS files by typing `const sportApi = provider.get("SportApi")`
+
+And calling proper method `sportApi.getTeamByName("KoronaKielce")`
