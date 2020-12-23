@@ -1,4 +1,4 @@
-Below you can see how project roles were distributed and what each of them means.
+# Main roles
 
 ### Tech Lead: Kuba Szajna
 * Makes decisions about what libraries should be used in the project
@@ -13,3 +13,16 @@ Below you can see how project roles were distributed and what each of them means
 * Organises meetings that summarises work (daily or weekly)
 * Assigns tasks
 * Clicks through the application, controls the quality, reports issues
+
+
+# Working with API
+* Kuba Szajna: [SportDataAPI](https://app.sportdataapi.com/documentation)
+* Adam Kostuch: [NewsAPI](https://newsapi.org/docs)
+* Karolina Gutka: [OpenWeatherMapAPI](https://openweathermap.org/api)
+* Kacper Żółkiewski: [FoodAPI](https://spoonacular.com/food-api/docs)
+* Mateusz Cabała: [CryptoCurrency - CoinpaprikaAPI](https://api.coinpaprika.com/#tag/Coins)
+
+### Main Page *:
+* Rafał Litwinowicz
+
+And ONLY if there will be enough time: [LufthansaAPI](https://developer.lufthansa.com/docs/read/api_details)
