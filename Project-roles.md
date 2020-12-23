@@ -25,4 +25,4 @@
 ### Main Page *:
 * Rafał Litwinowicz
 
-And ONLY if there will be enough time: [LufthansaAPI](https://developer.lufthansa.com/docs/read/api_details)
+*And ONLY if there will be enough time: [LufthansaAPI](https://developer.lufthansa.com/docs/read/api_details)
