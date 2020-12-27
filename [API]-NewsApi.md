@@ -4,4 +4,4 @@
 * News from poland
 * Health events
 
-* Desing: three sectors with 100% device width
+* Design: three sectors with 100% device width
