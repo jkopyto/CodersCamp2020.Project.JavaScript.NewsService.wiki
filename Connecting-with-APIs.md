@@ -8,8 +8,8 @@ Example:
 export default class SportApiService extends ApiService {
    constructor(){
       super({
-         API_KEY = process.env.SPORT_API_KEY
-         API_LINK = `https://api.example.com/api_key=${API_KEY}`
+         API_KEY: process.env.SPORT_API_KEY
+         API_LINK: `https://api.example.com/api_key=${process.env.SPORT_API_KEY}`
       })
    }
    
