@@ -1,9 +1,9 @@
 ### FoodAPI use case description
 
-* Searching receipts by nutrients
-* Searching receipts by ingredients
-* Displaying random receipt
-* Displaying most popular receipt
+* Searching recipes by nutrients
+* Searching recipes by ingredients
+* Displaying random recipe
+* Displaying most popular recipes
 * Displaying details of ingredient
 * Searching products by query (ex. pizza) or by macros ( < 400kcal)
 * Similar functionalities are available with vines
